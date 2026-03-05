@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>HTML&CSS_Assignment</title>
+  </head>
+
+  <body>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Transform Your Body at FitCore Gym</h1>
+        <p>
+          Join our premium fitness facility with state-of-the-art equipment,
+          expert trainers, and a supportive community dedicated to your success.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn primary">Start Your Journey</a>
+          <a href="#" class="btn secondary">Learn More</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="/images/hero-section-img.png" alt="FitCore Gym" />
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+      <h2>Why Choose FitCore Gym</h2>
+      <p class="section-subtitle">
+        We provide everything you need to achieve your fitness goals in a
+        welcoming and professional environment.
+      </p>
+
+      <!-- <div class="features">
+        <div class="feature-box one">
+          <h3>🏋️ Premium Equipment</h3>
+          <p>
+            Access the latest fitness equipment from top brands maintained to
+            the highest standards for your safety and performance.
+          </p>
+        </div>
+
+        <div class="feature-box two">
+          <h3>🎯 Expert Trainers</h3>
+          <p>
+            Certified personal trainers with years of experience ready to guide
+            you through your fitness journey with personalized programs.
+          </p>
+        </div>
+
+        <div class="feature-box three">
+          <h3>⏰ Flexible Hours</h3>
+          <p>
+            Open 24/7 to fit your schedule, whether you’re an early bird or
+            prefer late night workouts.
+          </p>
+        </div>
+        <div class="clearfix"></div>
+      </div> -->
+      <div class="features clearfix">
+        <div class="feature-box one">
+          <div class="icon">🏋️</div>
+          <h3>Premium Equipment</h3>
+          <p>
+            Access the latest fitness equipment from top brands maintained to
+            the highest standards for your safety and performance.
+          </p>
+        </div>
+
+        <div class="feature-box two">
+          <div class="icon">🎯</div>
+          <h3>Expert Trainers</h3>
+          <p>
+            Certified personal trainers with years of experience ready to guide
+            you through your fitness journey with personalized programs.
+          </p>
+        </div>
+
+        <div class="feature-box three">
+          <div class="icon">⏰</div>
+          <h3>Flexible Hours</h3>
+          <p>
+            Open 24/7 to fit your schedule, whether you’re an early bird or
+            prefer late night workouts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- More Than Gym Section -->
+    <section class="more-than-gym">
+      <div class="gym-image">
+        <img src="/images/why-choose-us.png" alt="Gym Training" />
+      </div>
+
+      <div class="gym-content">
+        <h2>More Than Just a Gym</h2>
+        <div class="gym-service">
+          <h4>Group Classes</h4>
+          <p>
+            Join energizing group fitness classes led by certified instructors.
+          </p>
+        </div>
+        <div class="gym-service">
+          <h4>Nutrition Guidance</h4>
+          <p>
+            Get expert advice on meal planning and nutrition to complement your
+            workouts.
+          </p>
+        </div>
+        <div class="gym-service">
+          <h4>Recovery Zone</h4>
+          <p>
+            Dedicated space for stretching, yoga, and recovery with specialized
+            equipment.
+          </p>
+        </div>
+      </div>
+      <!-- <div class="clearfix"></div> -->
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <h2>What Our Members Say</h2>
+      <p>
+        Join thousands of satisfied members who have transformed their lives at
+        FitCore.
+      </p>
+
+      <!-- Testimonials -->
+      <div
+        class="testimonial-card"
+        style="background-color: #eff6ff; border-color: var(--color-blue-200)"
+      >
+        <img src="/images/avatar-1.jpg" alt="David Martinez" />
+        <h4>David Martinez</h4>
+        <p class="achievement">Lost 35 lbs in 5 months</p>
+        <blockquote>
+          "FitCore completely changed my life. The trainers are amazing and the
+          community is so supportive. I've never felt stronger or more
+          confident."
+        </blockquote>
+      </div>
+
+      <div
+        class="testimonial-card"
+        style="
+          background-color: #ecfdf5;
+          border-color: var(--color-emerald-200);
+        "
+      >
+        <img src="/images/avatar-2.jpg" alt="Mike Chen" />
+        <h4>Mike Chen</h4>
+        <p class="achievement">Gained 15 lbs muscle</p>
+        <blockquote>
+          "The equipment is top-notch and always clean. Having open 24/7 means I
+          can work out whenever it fits my schedule. Highly recommend!"
+        </blockquote>
+      </div>
+
+      <div
+        class="testimonial-card"
+        style="background-color: #faf5ff; border-color: var(--color-purple-200)"
+      >
+        <img src="/images/avatar-3.jpg" alt="James Rodriguez" />
+        <h4>James Rodriguez</h4>
+        <p class="achievement">Marathon finisher</p>
+        <blockquote>
+          "The personal training sessions helped me train for my first marathon.
+          The expertise and motivation from the staff is unmatched."
+        </blockquote>
+      </div>
+
+      <div style="clear: both"></div>
+
+      <!-- Statistics -->
+      <div class="stats">
+        <div class="stat">
+          <h3>2500+</h3>
+          <p>Active Members</p>
+        </div>
+        <div class="stat">
+          <h3>15+</h3>
+          <p>Expert Trainers</p>
+        </div>
+        <div class="stat">
+          <h3>50+</h3>
+          <p>Group Classes</p>
+        </div>
+        <div class="stat">
+          <h3>24/7</h3>
+          <p>Access Hours</p>
+        </div>
+      </div>
+      <div style="clear: both"></div>
+    </section>
+
+    <!-- Membership Section -->
+    <section class="membership">
+      <h2>Ready to Start Your Fitness Journey?</h2>
+      <p>
+        Join FitCore today and get access to premium facilities, expert
+        guidance, and a community that supports your goals.
+      </p>
+
+      <form class="membership-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Frist Name</label>
+            <input
+              type="text"
+              id="fname"
+              name="fname"
+              placeholder="Enter your first name"
+            />
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input
+              type="text"
+              id="lname"
+              name="lname"
+              placeholder="Enter your last name"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="(555) 123-4567"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="membership">Membership Type</label>
+          <select id="membership" name="membership">
+            <option>Basic Membership - $29/month</option>
+            <option>Premium Membership - $59/month</option>
+            <option>VIP Membership - $99/month</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="goals">Fitness Goals</label>
+          <textarea
+            id="goals"
+            name="goals"
+            placeholder="Tell us about your fitness goals and what you hope to achieve"
+          ></textarea>
+        </div>
+        <div style="clear: both"></div>
+
+        <button type="submit" class="btn-join">Join FitCore Today</button>
+        <p class="terms">
+          By submitting this form, you agree to our terms of service and privacy
+          policy.
+        </p>
+      </form>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- About Us -->
+        <div class="footer-column about">
+          <h3>FitCore</h3>
+          <p>
+            Transform your body and mind at our premium fitness facility. Join
+            thousands of members who have achieved their fitness goals with our
+            expert guidance and state-of-the-art equipment.
+          </p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+            <a href="https://twitter.com" target="_blank">Twitter</a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#membership">Membership Form</a></li>
+          </ul>
+        </div>
+        <!-- Contact Info -->
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <div>Address:</div>
+          <p>123 Fitness Street, Downtown City, DC 12345</p>
+          <div>Phone:</div>
+          <p>
+            <a href="tel:+15551234567">(555) 123-4567</a>
+          </p>
+          <div>Hours:</div>
+          <p>Open 24/7</p>
+        </div>
+      </div>
+      <div class="clear-fix"></div>
+
+      <div class="footer-bottom">
+        <p>© 2025 FitCore Gym. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+      <div class="clear-fix"></div>
+    </footer>
+  </body>
+</html>
